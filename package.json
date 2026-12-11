@@ -1,0 +1,37 @@
+{
+  "name": "miniprogram-delivery-kit",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local CLI delivery pipeline for WeChat Mini Programs: one entry gate, layered delivery status, preview/upload via miniprogram-ci or the DevTools CLI, DevTools smoke tests.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.17"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "doctor": "node scripts/doctor.mjs",
+    "devtools:guard": "node scripts/devtools-guard.mjs",
+    "new": "node scripts/create-native-project.mjs",
+    "project:enter": "node scripts/delivery.mjs enter",
+    "mp:enter": "node scripts/delivery.mjs enter",
+    "pipeline:inspect": "node scripts/inspect-project.mjs",
+    "status:wechat": "node scripts/wechat-status.mjs",
+    "message:wechat": "node scripts/wechat-message.mjs",
+    "mp:dry": "node scripts/mp-ci.mjs dry",
+    "mp:preview": "node scripts/mp-ci.mjs preview",
+    "mp:upload": "node scripts/mp-ci.mjs upload",
+    "mp:preview:devtools": "node scripts/devtools-cli.mjs preview",
+    "mp:upload:devtools": "node scripts/devtools-cli.mjs upload",
+    "mp:smoke": "node scripts/smoke-automator.mjs",
+    "handoff": "node scripts/print-handoff.mjs"
+  },
+  "devDependencies": {
+    "@weapp-vite/miniprogram-automator": "^1.2.5",
+    "dotenv": "^17.4.2",
+    "fs-extra": "^11.3.4",
+    "minimist": "^1.2.8",
+    "miniprogram-ci": "^2.1.31",
+    "qrcode-terminal": "^0.12.0"
+  }
+}

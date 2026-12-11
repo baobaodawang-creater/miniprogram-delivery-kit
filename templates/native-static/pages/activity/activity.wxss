@@ -1,0 +1,86 @@
+.activity-page {
+  padding-bottom: 170rpx;
+}
+
+.activity-hero {
+  height: 420rpx;
+  border-radius: 34rpx;
+}
+
+.activity-badge {
+  position: absolute;
+  left: 28rpx;
+  bottom: 28rpx;
+  z-index: 1;
+  padding: 10rpx 22rpx;
+  border-radius: 999rpx;
+  background: rgba(255, 250, 240, 0.9);
+  color: #2f6b3f;
+  font-weight: 800;
+}
+
+.activity-detail {
+  margin-top: 24rpx;
+  padding: 30rpx;
+}
+
+.activity-title {
+  font-size: 42rpx;
+  font-weight: 800;
+  color: #243629;
+}
+
+.activity-summary {
+  margin-top: 16rpx;
+  color: #6f604f;
+  line-height: 1.6;
+}
+
+.meta-list {
+  margin-top: 28rpx;
+  border-top: 1rpx solid #eee0c9;
+}
+
+.meta-row {
+  min-height: 86rpx;
+  border-bottom: 1rpx solid #eee0c9;
+  display: flex;
+  align-items: center;
+}
+
+.meta-label {
+  width: 110rpx;
+  color: #8a7359;
+}
+
+.meta-value {
+  flex: 1;
+  color: #243629;
+  font-weight: 700;
+}
+
+.route-box {
+  margin-top: 28rpx;
+  padding: 24rpx;
+  border-radius: 20rpx;
+  background: #edf4df;
+}
+
+.route-title {
+  color: #2f6b3f;
+  font-weight: 800;
+}
+
+.route-item {
+  margin-top: 14rpx;
+  color: #5f705e;
+  font-size: 25rpx;
+}
+
+.reserve-btn {
+  position: fixed;
+  left: 28rpx;
+  right: 28rpx;
+  bottom: calc(28rpx + env(safe-area-inset-bottom));
+  z-index: 10;
+}

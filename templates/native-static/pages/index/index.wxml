@@ -1,0 +1,47 @@
+<view class="page home-page">
+  <view class="hero image-block">
+    <view class="hero-copy">
+      <view class="pill hero-pill">乡村文旅 · 静态演示版</view>
+      <view class="hero-title">青山慢生活</view>
+      <view class="hero-subtitle">把山野、好物、活动和接待服务装进一个轻量小程序。</view>
+    </view>
+  </view>
+
+  <view class="section">
+    <view class="section-head">
+      <view class="section-title">服务入口</view>
+      <view class="section-note">可快速换皮</view>
+    </view>
+    <view class="entry-grid">
+      <button class="entry-card card" wx:for="{{entries}}" wx:key="title" data-target="{{item.target}}" bindtap="goEntry">
+        <view class="entry-icon">{{index + 1}}</view>
+        <view class="entry-title">{{item.title}}</view>
+        <view class="entry-desc">{{item.desc}}</view>
+      </button>
+    </view>
+  </view>
+
+  <view class="section">
+    <view class="section-head">
+      <view class="section-title">近期活动</view>
+      <button class="ghost-btn" bindtap="goActivity">查看详情</button>
+    </view>
+    <view class="activity-list">
+      <button class="activity-card card" wx:for="{{activities}}" wx:key="title" bindtap="goActivity">
+        <view class="activity-date">
+          <view class="activity-tag">{{item.tag}}</view>
+          <view class="activity-time">{{item.time}}</view>
+        </view>
+        <view class="activity-main">
+          <view class="activity-title">{{item.title}}</view>
+          <view class="activity-text">集合自然讲解、村民共创和在地餐食，适合做客户演示。</view>
+        </view>
+      </button>
+    </view>
+  </view>
+
+  <button class="service-float" bindtap="contactDemo">
+    <view class="service-dot"></view>
+    <view>客服</view>
+  </button>
+</view>

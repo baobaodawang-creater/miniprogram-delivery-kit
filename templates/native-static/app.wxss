@@ -1,0 +1,133 @@
+page {
+  min-height: 100%;
+  background: #f7f1e6;
+  color: #243629;
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+  font-size: 28rpx;
+}
+
+view,
+text,
+button {
+  box-sizing: border-box;
+}
+
+button {
+  padding: 0;
+  margin: 0;
+  border-radius: 0;
+  background: transparent;
+  line-height: 1.4;
+  font-size: 28rpx;
+}
+
+button::after {
+  border: 0;
+}
+
+.page {
+  min-height: 100vh;
+  padding: 28rpx 28rpx 160rpx;
+}
+
+.section {
+  margin-top: 28rpx;
+}
+
+.section-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: 18rpx;
+}
+
+.section-title {
+  font-size: 34rpx;
+  font-weight: 700;
+  color: #213526;
+}
+
+.section-note {
+  font-size: 24rpx;
+  color: #8a7359;
+}
+
+.card {
+  border-radius: 22rpx;
+  background: #fffaf0;
+  box-shadow: 0 10rpx 26rpx rgba(75, 57, 35, 0.08);
+  overflow: hidden;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44rpx;
+  padding: 8rpx 18rpx;
+  border-radius: 999rpx;
+  background: #edf4df;
+  color: #2f6b3f;
+  font-size: 23rpx;
+}
+
+.primary-btn {
+  min-height: 78rpx;
+  padding: 0 30rpx;
+  border-radius: 999rpx;
+  background: #2f6b3f;
+  color: #fffaf0;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.secondary-btn {
+  min-height: 76rpx;
+  padding: 0 30rpx;
+  border-radius: 999rpx;
+  background: #e8d2b2;
+  color: #5c3d22;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ghost-btn {
+  min-height: 58rpx;
+  padding: 0 22rpx;
+  border: 1rpx solid #d9c4a0;
+  border-radius: 999rpx;
+  color: #5c3d22;
+  background: rgba(255, 250, 240, 0.86);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.muted {
+  color: #847663;
+}
+
+.price {
+  color: #a74d22;
+  font-weight: 800;
+}
+
+.image-block {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #6f9d62 0%, #d9c4a0 52%, #b77742 100%);
+}
+
+.image-block::before {
+  content: "";
+  position: absolute;
+  left: 8%;
+  right: 8%;
+  bottom: -18rpx;
+  height: 92rpx;
+  border-radius: 80rpx 80rpx 0 0;
+  background: rgba(255, 250, 240, 0.34);
+}

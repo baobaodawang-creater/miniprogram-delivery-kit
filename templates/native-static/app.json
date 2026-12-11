@@ -1,0 +1,39 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/shop/shop",
+    "pages/me/me",
+    "pages/product/product",
+    "pages/activity/activity",
+    "pages/cart/cart"
+  ],
+  "window": {
+    "navigationBarTitleText": "青山文旅",
+    "navigationBarBackgroundColor": "#2f6b3f",
+    "navigationBarTextStyle": "white",
+    "backgroundTextStyle": "dark",
+    "backgroundColor": "#f7f1e6"
+  },
+  "tabBar": {
+    "color": "#7a6a55",
+    "selectedColor": "#2f6b3f",
+    "backgroundColor": "#fffaf0",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/shop/shop",
+        "text": "青山好物"
+      },
+      {
+        "pagePath": "pages/me/me",
+        "text": "我的"
+      }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

@@ -1,0 +1,89 @@
+.product-page {
+  padding-bottom: 180rpx;
+}
+
+.detail-image {
+  height: 520rpx;
+  border-radius: 34rpx;
+}
+
+.detail-badge {
+  position: absolute;
+  left: 28rpx;
+  top: 28rpx;
+  z-index: 1;
+  padding: 10rpx 20rpx;
+  border-radius: 999rpx;
+  background: rgba(255, 250, 240, 0.88);
+  color: #2f6b3f;
+  font-size: 24rpx;
+  font-weight: 700;
+}
+
+.detail-card {
+  margin-top: 24rpx;
+  padding: 30rpx;
+}
+
+.product-name {
+  color: #243629;
+  font-size: 42rpx;
+  font-weight: 800;
+}
+
+.product-price {
+  margin-top: 16rpx;
+}
+
+.product-price .price {
+  font-size: 42rpx;
+}
+
+.unit {
+  color: #8a7359;
+  font-size: 24rpx;
+}
+
+.product-desc {
+  margin-top: 18rpx;
+  color: #6f604f;
+  line-height: 1.55;
+}
+
+.info-box {
+  margin-top: 26rpx;
+  padding: 24rpx;
+  border-radius: 20rpx;
+  background: #f7f1e6;
+}
+
+.info-title {
+  color: #2f6b3f;
+  font-weight: 800;
+}
+
+.info-text {
+  margin-top: 12rpx;
+  color: #7a6a55;
+  line-height: 1.6;
+  font-size: 25rpx;
+}
+
+.detail-actions {
+  position: fixed;
+  left: 28rpx;
+  right: 28rpx;
+  bottom: calc(28rpx + env(safe-area-inset-bottom));
+  z-index: 10;
+  display: flex;
+  align-items: center;
+}
+
+.action-btn {
+  flex: 1;
+  margin-right: 16rpx;
+}
+
+.action-btn:last-child {
+  margin-right: 0;
+}

@@ -1,0 +1,48 @@
+<view class="page shop-page">
+  <view class="shop-hero card">
+    <view>
+      <view class="pill">乡野货架</view>
+      <view class="shop-title">青山好物</view>
+      <view class="shop-desc">9 个静态商品卡片，可替换为客户真实商品表。</view>
+    </view>
+    <view class="shop-basket">篮</view>
+  </view>
+
+  <scroll-view class="category-scroll" scroll-x="true" show-scrollbar="false">
+    <view class="category-row">
+      <button
+        wx:for="{{categories}}"
+        wx:key="*this"
+        class="category-chip {{activeCategory === item ? 'category-chip-active' : ''}}"
+        data-category="{{item}}"
+        bindtap="changeCategory"
+      >
+        {{item}}
+      </button>
+    </view>
+  </scroll-view>
+
+  <view class="product-grid">
+    <button class="product-card card" wx:for="{{filteredProducts}}" wx:key="id" data-item="{{item}}" bindtap="goProduct">
+      <view class="product-image image-block">
+        <view class="product-category">{{item.category}}</view>
+      </view>
+      <view class="product-body">
+        <view class="product-name">{{item.name}}</view>
+        <view class="product-desc">{{item.desc}}</view>
+        <view class="product-meta">
+          <view><text class="price">¥{{item.price}}</text><text class="unit"> / {{item.unit}}</text></view>
+          <view class="detail-link">详情</view>
+        </view>
+      </view>
+    </button>
+  </view>
+
+  <view class="cart-bar">
+    <view>
+      <view class="cart-main">已选 {{cartCount}} 件</view>
+      <view class="cart-sub">演示合计 ¥{{cartTotal}}</view>
+    </view>
+    <button class="primary-btn cart-btn" bindtap="goCart">去结算</button>
+  </view>
+</view>

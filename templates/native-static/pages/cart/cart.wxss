@@ -1,0 +1,131 @@
+.cart-page {
+  padding-bottom: 180rpx;
+}
+
+.cart-head {
+  min-height: 150rpx;
+  padding: 28rpx;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cart-title {
+  font-size: 40rpx;
+  font-weight: 800;
+  color: #243629;
+}
+
+.cart-note {
+  margin-top: 10rpx;
+  color: #8a7359;
+  font-size: 24rpx;
+}
+
+.cart-count {
+  min-width: 92rpx;
+  height: 56rpx;
+  border-radius: 999rpx;
+  background: #edf4df;
+  color: #2f6b3f;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+.cart-list {
+  margin-top: 24rpx;
+}
+
+.cart-item {
+  min-height: 158rpx;
+  margin-bottom: 18rpx;
+  padding: 18rpx;
+  display: flex;
+  align-items: center;
+}
+
+.item-image {
+  width: 122rpx;
+  height: 122rpx;
+  flex: none;
+  border-radius: 22rpx;
+}
+
+.item-main {
+  flex: 1;
+  margin-left: 20rpx;
+}
+
+.item-name {
+  font-size: 30rpx;
+  font-weight: 800;
+  color: #243629;
+}
+
+.item-price {
+  margin-top: 12rpx;
+}
+
+.stepper {
+  width: 184rpx;
+  height: 58rpx;
+  border-radius: 999rpx;
+  background: #f7f1e6;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  overflow: hidden;
+}
+
+.step-btn {
+  width: 58rpx;
+  height: 58rpx;
+  color: #2f6b3f;
+  font-size: 34rpx;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.step-count {
+  min-width: 58rpx;
+  text-align: center;
+  color: #243629;
+  font-weight: 800;
+}
+
+.checkout-bar {
+  position: fixed;
+  left: 28rpx;
+  right: 28rpx;
+  bottom: calc(28rpx + env(safe-area-inset-bottom));
+  z-index: 10;
+  min-height: 112rpx;
+  padding: 18rpx 18rpx 18rpx 28rpx;
+  border-radius: 30rpx;
+  background: #243629;
+  color: #fffaf0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 14rpx 36rpx rgba(36, 54, 41, 0.22);
+}
+
+.checkout-label {
+  color: #e8d2b2;
+  font-size: 23rpx;
+}
+
+.checkout-total {
+  margin-top: 4rpx;
+  font-size: 38rpx;
+  font-weight: 800;
+}
+
+.checkout-btn {
+  width: 210rpx;
+  background: #b77742;
+}

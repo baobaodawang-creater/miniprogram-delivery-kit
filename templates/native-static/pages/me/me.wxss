@@ -1,0 +1,119 @@
+.profile-card {
+  min-height: 180rpx;
+  padding: 28rpx;
+  display: flex;
+  align-items: center;
+}
+
+.avatar {
+  width: 112rpx;
+  height: 112rpx;
+  border-radius: 40rpx;
+  background: linear-gradient(135deg, #2f6b3f, #b77742);
+  color: #fffaf0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 46rpx;
+  font-weight: 800;
+}
+
+.profile-main {
+  flex: 1;
+  margin-left: 22rpx;
+}
+
+.nickname {
+  font-size: 34rpx;
+  font-weight: 800;
+  color: #243629;
+}
+
+.profile-note {
+  margin-top: 8rpx;
+  color: #8a7359;
+  font-size: 24rpx;
+}
+
+.profile-btn {
+  width: 150rpx;
+  flex: none;
+}
+
+.points-card {
+  margin-top: 24rpx;
+  padding: 30rpx;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(135deg, #edf4df, #fffaf0 48%, #e8d2b2);
+}
+
+.points-label {
+  color: #2f6b3f;
+  font-size: 24rpx;
+  font-weight: 700;
+}
+
+.points-value {
+  margin-top: 8rpx;
+  font-size: 58rpx;
+  font-weight: 800;
+  color: #a74d22;
+}
+
+.points-copy {
+  width: 360rpx;
+  color: #6f604f;
+  font-size: 24rpx;
+  line-height: 1.5;
+}
+
+.action-list {
+  margin-top: 18rpx;
+}
+
+.action-row {
+  min-height: 112rpx;
+  margin-bottom: 16rpx;
+  padding: 22rpx 26rpx;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-align: left;
+}
+
+.action-title {
+  font-size: 29rpx;
+  font-weight: 700;
+  color: #243629;
+}
+
+.action-desc {
+  margin-top: 8rpx;
+  color: #8a7359;
+  font-size: 23rpx;
+}
+
+.action-arrow {
+  color: #b77742;
+  font-size: 46rpx;
+  line-height: 1;
+}
+
+.notice-card {
+  margin-top: 24rpx;
+  padding: 28rpx;
+}
+
+.notice-title {
+  font-weight: 800;
+  color: #2f6b3f;
+}
+
+.notice-text {
+  margin-top: 12rpx;
+  color: #7a6a55;
+  line-height: 1.6;
+  font-size: 25rpx;
+}

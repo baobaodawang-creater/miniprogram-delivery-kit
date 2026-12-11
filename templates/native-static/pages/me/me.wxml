@@ -1,0 +1,36 @@
+<view class="page me-page">
+  <view class="profile-card card">
+    <view class="avatar">青</view>
+    <view class="profile-main">
+      <view class="nickname">青山访客</view>
+      <view class="profile-note">静态演示版，不含真实登录</view>
+    </view>
+    <button class="ghost-btn profile-btn" bindtap="showDemoToast">登录占位</button>
+  </view>
+
+  <view class="points-card card">
+    <view>
+      <view class="points-label">小红花 / 积分</view>
+      <view class="points-value">128</view>
+    </view>
+    <view class="points-copy">可替换为客户会员等级、研学积分或消费成长值。</view>
+  </view>
+
+  <view class="section">
+    <view class="section-title">我的服务</view>
+    <view class="action-list">
+      <button class="action-row card" wx:for="{{actions}}" wx:key="title" bindtap="showDemoToast">
+        <view>
+          <view class="action-title">{{item.title}}</view>
+          <view class="action-desc">{{item.desc}}</view>
+        </view>
+        <view class="action-arrow">›</view>
+      </button>
+    </view>
+  </view>
+
+  <view class="notice-card card">
+    <view class="notice-title">演示说明</view>
+    <view class="notice-text">当前页面用于客户看版，不会读取微信用户信息，不会保存手机号，也不会发起任何后端请求。</view>
+  </view>
+</view>

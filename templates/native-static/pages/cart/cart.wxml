@@ -1,0 +1,32 @@
+<view class="page cart-page">
+  <view class="cart-head card">
+    <view>
+      <view class="cart-title">购物车</view>
+      <view class="cart-note">静态演示版，不创建真实订单</view>
+    </view>
+    <view class="cart-count">{{items.length}} 件</view>
+  </view>
+
+  <view class="cart-list">
+    <view class="cart-item card" wx:for="{{items}}" wx:key="id">
+      <view class="item-image image-block"></view>
+      <view class="item-main">
+        <view class="item-name">{{item.name}}</view>
+        <view class="item-price price">¥{{item.price}}</view>
+      </view>
+      <view class="stepper">
+        <button class="step-btn" data-id="{{item.id}}" data-delta="-1" bindtap="changeCount">-</button>
+        <view class="step-count">{{item.count}}</view>
+        <button class="step-btn" data-id="{{item.id}}" data-delta="1" bindtap="changeCount">+</button>
+      </view>
+    </view>
+  </view>
+
+  <view class="checkout-bar">
+    <view>
+      <view class="checkout-label">合计</view>
+      <view class="checkout-total">¥{{total}}</view>
+    </view>
+    <button class="primary-btn checkout-btn" bindtap="checkout">去结算</button>
+  </view>
+</view>

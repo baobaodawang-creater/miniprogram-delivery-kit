@@ -1,0 +1,21 @@
+<view class="page product-page">
+  <view class="detail-image image-block">
+    <view class="detail-badge">在地好物</view>
+  </view>
+
+  <view class="detail-card card">
+    <view class="product-name">{{product.name}}</view>
+    <view class="product-price"><text class="price">¥{{product.price}}</text><text class="unit"> / {{product.unit}}</text></view>
+    <view class="product-desc">{{product.desc}}</view>
+
+    <view class="info-box">
+      <view class="info-title">商品简介</view>
+      <view class="info-text">这里展示客户商品卖点、产地故事、规格说明和配送提示。当前为静态演示，不读取库存，不创建真实订单。</view>
+    </view>
+  </view>
+
+  <view class="detail-actions">
+    <button class="secondary-btn action-btn" bindtap="addCart">加入购物车</button>
+    <button class="primary-btn action-btn" bindtap="buyNow">立即购买</button>
+  </view>
+</view>

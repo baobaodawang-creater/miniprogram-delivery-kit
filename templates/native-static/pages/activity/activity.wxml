@@ -1,0 +1,34 @@
+<view class="page activity-page">
+  <view class="activity-hero image-block">
+    <view class="activity-badge">周末活动</view>
+  </view>
+
+  <view class="activity-detail card">
+    <view class="activity-title">春日茶山慢行</view>
+    <view class="activity-summary">从村口出发，走过茶山、溪边和手作工坊，适合亲子、团建和客户接待演示。</view>
+
+    <view class="meta-list">
+      <view class="meta-row">
+        <view class="meta-label">时间</view>
+        <view class="meta-value">周六 09:30 - 12:00</view>
+      </view>
+      <view class="meta-row">
+        <view class="meta-label">地点</view>
+        <view class="meta-value">青山村游客中心集合</view>
+      </view>
+      <view class="meta-row">
+        <view class="meta-label">价格</view>
+        <view class="meta-value price">¥68 / 人</view>
+      </view>
+    </view>
+
+    <view class="route-box">
+      <view class="route-title">活动安排</view>
+      <view class="route-item">09:30 村口集合与安全说明</view>
+      <view class="route-item">10:00 茶山慢行与在地讲解</view>
+      <view class="route-item">11:10 手作体验与合影</view>
+    </view>
+  </view>
+
+  <button class="primary-btn reserve-btn" bindtap="reserve">预约活动</button>
+</view>
